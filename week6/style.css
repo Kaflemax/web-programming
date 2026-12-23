@@ -1,0 +1,559 @@
+
+/* =========================================
+   KAFLEMAX CORPORATION
+   BOOTSTRAP 5.3.3 WEBSITE
+   BLACK & PURPLE GAMING THEME
+========================================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #08060d;
+    color: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.site-header {
+    background-color: #100b19;
+    border-bottom: 2px solid #8b2cff;
+    box-shadow: 0 3px 20px rgba(139, 44, 255, 0.25);
+}
+
+.logo h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.logo h2 span,
+.footer-logo h2 span {
+    color: #a855f7;
+}
+
+.logo p {
+    color: #b99bd8;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.navbar-nav .nav-link {
+    color: #dddddd;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 18px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #c084fc;
+    text-shadow: 0 0 12px #a855f7;
+}
+
+/* ALERT SECTION */
+
+.alerts-section {
+    padding-top: 35px;
+    padding-bottom: 15px;
+}
+
+.alert {
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* CUSTOM BOOTSTRAP ALERT COLORS */
+
+.alert-success {
+    background-color: #10291d;
+    color: #8df0b5;
+    border-color: #198754;
+}
+
+.alert-primary {
+    background-color: #241333;
+    color: #e9d5ff;
+    border-color: #8b2cff;
+}
+
+.alert-secondary {
+    background-color: #29232f;
+    color: #e0d5e9;
+    border-color: #766582;
+}
+
+.alert-warning {
+    background-color: #30250e;
+    color: #ffdc80;
+    border-color: #ffc107;
+}
+
+.alert-danger {
+    background-color: #321419;
+    color: #ff9ba5;
+    border-color: #dc3545;
+}
+
+.alert-info {
+    background-color: #10252d;
+    color: #9be7ff;
+    border-color: #0dcaf0;
+}
+
+/* COMPONENT HEADINGS */
+
+.component-heading {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.component-heading span {
+    color: #a855f7;
+}
+
+/* BUTTON SECTION */
+
+.button-section {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+/* BOOTSTRAP BUTTON CUSTOMIZATION */
+
+.btn {
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 10px 22px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+/* PRIMARY BUTTON */
+
+.btn-primary {
+    background-color: #7e22ce;
+    border-color: #a855f7;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #c084fc;
+    border-color: #c084fc;
+    color: black;
+}
+
+/* SECONDARY BUTTON */
+
+.btn-secondary {
+    background-color: #51445f;
+    border-color: #766582;
+    color: white;
+}
+
+/* SUCCESS BUTTON */
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+    color: white;
+}
+
+/* WARNING BUTTON */
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #171020;
+}
+
+/* DANGER BUTTON */
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+/* INFO BUTTON */
+
+.btn-info {
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+    color: #08060d;
+}
+
+/* LIGHT AND DARK BUTTONS */
+
+.btn-light {
+    color: #171020;
+}
+
+.btn-dark {
+    background-color: #171020;
+    border-color: #8b2cff;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(126, 34, 206, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            120deg,
+            #08060d,
+            #190d29,
+            #08060d
+        );
+
+    border-bottom: 1px solid #54218c;
+}
+
+.min-vh-50 {
+    min-height: 500px;
+}
+
+.hero-content {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.hero-tag {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    line-height: 1.1;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: #a855f7;
+    text-shadow: 0 0 25px rgba(168, 85, 247, 0.7);
+}
+
+.hero h3 {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.hero-description {
+    color: #b9b0c5;
+    max-width: 550px;
+    margin: 15px 0 35px;
+    font-size: 16px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #a855f7;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: white;
+    font-size: 38px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 span {
+    color: #a855f7;
+}
+
+/* FEATURED GAMES SECTION */
+
+.games-section {
+    padding: 85px 0;
+    background-color: #0b0811;
+}
+
+.game-card {
+    background-color: #171020;
+    color: white;
+    border: 1px solid #38204d;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    border-color: #a855f7;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.35);
+}
+
+.game-card .card-img-top {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.game-card:hover .card-img-top {
+    transform: scale(1.04);
+}
+
+.game-card .card-body {
+    padding: 18px;
+}
+
+.game-card .card-title {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.game-card .card-text {
+    color: #a99bb8;
+    font-size: 13px;
+}
+
+/* LATEST NEWS SECTION */
+
+.news-section {
+    padding: 85px 0;
+    background-color: #100b19;
+    border-top: 1px solid #39204f;
+}
+
+.news-card {
+    background-color: #1a1124;
+    color: white;
+    border: 1px solid #43235c;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.25);
+}
+
+.news-card .card-img-top {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.news-card .card-body {
+    padding: 20px;
+}
+
+.news-card .card-title {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.news-card .card-text {
+    color: #b9afc5;
+    font-size: 14px;
+}
+
+/* NEWS BADGES */
+
+.news-card .badge {
+    letter-spacing: 1px;
+    padding: 8px 12px;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 90px 0;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(126, 34, 206, 0.2),
+            transparent 60%
+        ),
+        #08060d;
+}
+
+.about-content {
+    max-width: 750px;
+}
+
+.about-tag {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.about-content h2 {
+    color: white;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.about-content h2 span {
+    color: #a855f7;
+}
+
+.about-content > p:not(.about-tag) {
+    color: #b9afc5;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #100b19;
+    padding: 45px 0 25px;
+    border-top: 2px solid #8b2cff;
+    box-shadow: 0 -5px 25px rgba(139, 44, 255, 0.15);
+}
+
+.footer-logo h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.footer-logo p {
+    color: #b99bd8;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #c9bed4;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #c084fc;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #38204d;
+    opacity: 1;
+    margin: 20px 0;
+}
+
+.copyright {
+    color: #887b95;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .logo h2 {
+        font-size: 25px;
+    }
+
+    .hero-section {
+        min-height: 450px;
+    }
+
+    .min-vh-50 {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .component-heading {
+        font-size: 23px;
+    }
+
+    .games-section,
+    .news-section {
+        padding: 60px 0;
+    }
+
+    .about-section {
+        padding: 65px 0;
+    }
+
+    .alerts-section {
+        padding-top: 25px;
+    }
+
+    .button-section {
+        padding-bottom: 30px;
+    }
+}

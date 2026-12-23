@@ -1,0 +1,910 @@
+
+/* =========================================
+   KAFLEMAX CORPORATION PVT. LTD.
+   BOOTSTRAP 5 GAMING WEBSITE
+   PURPLE + BLUE + GREEN THEME
+========================================= */
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #08060d;
+    color: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   HEADER / NAVBAR
+========================================= */
+
+.navbar {
+    background: #100b19;
+    border-bottom: 2px solid #8b2cff;
+    box-shadow: 0 3px 20px rgba(139, 44, 255, 0.25);
+}
+
+.navbar-brand h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+    font-weight: 900;
+    color: white;
+    margin: 0;
+}
+
+.navbar-brand h2 span,
+.footer-logo h2 span {
+    color: #a855f7;
+}
+
+.navbar-brand p {
+    color: #b99bd8;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.nav-link {
+    color: #dddddd !important;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #c084fc !important;
+    text-shadow: 0 0 12px #a855f7;
+}
+
+.navbar-toggler {
+    border-color: #a855f7;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(126, 34, 206, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            120deg,
+            #08060d,
+            #190d29,
+            #08060d
+        );
+
+    border-bottom: 1px solid #54218c;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tag {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    line-height: 1.1;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: #a855f7;
+    text-shadow: 0 0 25px rgba(168, 85, 247, 0.7);
+}
+
+.hero h3 {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.hero-description {
+    color: #b9b0c5;
+    max-width: 550px;
+    margin: 15px 0 35px;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.btn-primary {
+    background: linear-gradient(
+        90deg,
+        #7e22ce,
+        #a855f7
+    );
+
+    border: 1px solid #c084fc;
+    color: white;
+
+    padding: 12px 22px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #c084fc;
+    border-color: #c084fc;
+    color: black;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 20px #a855f7;
+}
+
+
+/* =========================================
+   SECONDARY BUTTON
+========================================= */
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #a855f7;
+    color: #c084fc;
+
+    padding: 12px 22px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #a855f7;
+    border-color: #a855f7;
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #a855f7;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 span {
+    color: #a855f7;
+}
+
+
+/* =========================================
+   FEATURED GAMES
+========================================= */
+
+.games-section {
+    padding: 85px 0;
+    background: #0b0811;
+}
+
+.game-card {
+    background: #171020;
+    border: 1px solid #38204d;
+    border-radius: 10px;
+    overflow: hidden;
+
+    transition: 0.4s;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+
+    color: white;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    border-color: #a855f7;
+
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.35);
+}
+
+.game-card img {
+    height: 190px;
+    width: 100%;
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.game-card:hover img {
+    transform: scale(1.05);
+}
+
+.game-card .card-title {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.game-card .card-text {
+    color: #a99bb8;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   UPDATED GAMES
+   BLUE AND GREEN THEME
+========================================= */
+
+.updated-games-section {
+    padding: 85px 0;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(0, 123, 255, 0.20),
+            transparent 40%
+        ),
+
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(25, 220, 120, 0.15),
+            transparent 40%
+        ),
+
+        #07131c;
+
+    border-top: 1px solid #087eaa;
+    border-bottom: 1px solid #087eaa;
+}
+
+
+/* UPDATED GAMES HEADING */
+
+.updated-games-section .section-heading p {
+    color: #22c55e;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.updated-games-section .section-heading h2 {
+    color: white;
+}
+
+.updated-games-section .section-heading h2 span {
+    color: #0dcaf0;
+}
+
+
+/* UPDATE CARDS */
+
+.update-card {
+    background: #0d202b;
+    color: white;
+
+    border: 1px solid #087eaa;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.12);
+
+    transition: 0.4s;
+}
+
+.update-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #22c55e;
+
+    box-shadow:
+        0 0 25px rgba(13, 202, 240, 0.25),
+        0 0 25px rgba(34, 197, 94, 0.15);
+}
+
+
+/* UPDATE IMAGES */
+
+.update-card img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.update-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* UPDATE CARD CONTENT */
+
+.update-card .card-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.update-card .card-text {
+    color: #b5cbd5;
+    font-size: 14px;
+    margin: 15px 0 20px;
+}
+
+.update-version {
+    color: #22c55e;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* GREEN UPDATE BADGES */
+
+.update-card .badge {
+    background: #198754 !important;
+    color: white;
+
+    padding: 9px 13px;
+    letter-spacing: 1px;
+
+    border-radius: 5px;
+}
+
+
+/* BLUE PRIMARY BUTTON */
+
+.updated-games-section .btn-primary {
+    background: linear-gradient(
+        90deg,
+        #0878e8,
+        #0dcaf0
+    );
+
+    border: 1px solid #0dcaf0;
+    color: white;
+
+    font-weight: bold;
+}
+
+.updated-games-section .btn-primary:hover {
+    background: #0dcaf0;
+    color: #07131c;
+
+    box-shadow: 0 0 20px #0dcaf0;
+}
+
+
+/* GREEN SECONDARY BUTTON */
+
+.btn-update-secondary {
+    background: linear-gradient(
+        90deg,
+        #15803d,
+        #22c55e
+    );
+
+    color: white;
+    border: 1px solid #22c55e;
+
+    padding: 13px 28px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-update-secondary:hover {
+    background: #22c55e;
+    color: #07131c;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 20px #22c55e;
+}
+
+
+/* =========================================
+   LATEST NEWS
+========================================= */
+
+.news-section {
+    padding: 85px 0;
+    background: #100b19;
+    border-top: 1px solid #39204f;
+}
+
+.news-card {
+    background: #1a1124;
+    border: 1px solid #43235c;
+    border-radius: 10px;
+
+    overflow: hidden;
+    color: white;
+
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #a855f7;
+
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.25);
+}
+
+.news-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.news-category {
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.news-card .card-title {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.news-card .card-text {
+    color: #b9afc5;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+    padding: 90px 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(126, 34, 206, 0.2),
+            transparent 60%
+        ),
+
+        #08060d;
+}
+
+.about-content > p:first-child {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.about-content h2 span {
+    color: #a855f7;
+}
+
+.about-content > p:nth-of-type(2) {
+    color: #b9afc5;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: #100b19;
+
+    padding: 45px 0 25px;
+
+    border-top: 2px solid #8b2cff;
+
+    box-shadow: 0 -5px 25px rgba(139, 44, 255, 0.15);
+}
+
+.footer-logo h2 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.footer-logo p {
+    color: #b99bd8;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    display: inline-block;
+
+    margin: 0 12px;
+
+    color: #c9bed4;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #c084fc;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #38204d;
+
+    opacity: 1;
+
+    margin: 20px 0;
+}
+
+.copyright {
+    color: #887b95;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .games-section,
+    .news-section,
+    .updated-games-section {
+        padding: 60px 0;
+    }
+
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+    .game-card img {
+        height: 190px;
+    }
+
+    .update-card img {
+        height: 190px;
+    }
+
+    .news-card img {
+        height: 190px;
+    }
+
+    .footer-links a {
+        margin: 5px 8px;
+    }
+
+}
+
+/* =========================================
+   REGISTRATION PAGE - ASSIGNMENT 7
+========================================= */
+
+.registration-section {
+    background: #08060d;
+    padding: 75px 0;
+}
+
+.registration-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+.registration-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.registration-heading p:first-child {
+    color: #c084fc;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.registration-heading h2 {
+    color: white;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.registration-heading h2 span {
+    color: #a855f7;
+}
+
+.registration-form {
+    background: #100b19;
+    border: 1px solid #39204f;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.form-section-title {
+    color: #c084fc;
+    font-size: 21px;
+    border-bottom: 1px solid #39204f;
+    padding-bottom: 12px;
+    margin: 25px 0 20px;
+}
+
+.registration-form .form-group {
+    margin-bottom: 20px;
+}
+
+.registration-form .form-group > label {
+    display: block;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.registration-form input:not([type="radio"]):not([type="checkbox"]),
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 13px;
+    background: #190d29;
+    border: 1px solid #39204f;
+    color: white;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.registration-form input:focus,
+.registration-form select:focus,
+.registration-form textarea:focus {
+    outline: 1px solid #a855f7;
+    border-color: #a855f7;
+}
+
+.registration-form input::placeholder,
+.registration-form textarea::placeholder {
+    color: #b9afc5;
+}
+
+.registration-form input[type="date"] {
+    color-scheme: dark;
+}
+
+.registration-form select option {
+    background: #190d29;
+    color: white;
+}
+
+.registration-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.registration-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.registration-form .choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.registration-form .choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b9afc5;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.registration-form .choice input {
+    accent-color: #a855f7;
+}
+
+.terms-group {
+    background: #190d29;
+    border: 1px solid #39204f;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.terms-group .choice {
+    color: white;
+}
+
+.registration-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.registration-buttons button {
+    flex: 1;
+    padding: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration-buttons .btn-primary {
+    background: linear-gradient(90deg, #7e22ce, #a855f7);
+    border: 1px solid #c084fc;
+    color: white;
+}
+
+.registration-buttons .btn-secondary {
+    background: transparent;
+    border: 1px solid #a855f7;
+    color: #c084fc;
+}
+
+.registration-buttons .btn-primary:hover {
+    background: #c084fc;
+    color: black;
+}
+
+.registration-buttons .btn-secondary:hover {
+    background: #a855f7;
+    color: white;
+}
+
+.registration-message {
+    display: none;
+    padding: 12px;
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.registration-message.success-message {
+    display: block;
+    color: #86efac;
+    background: #10251a;
+    border: 1px solid #22c55e;
+}
+
+.registration-message.error-message {
+    display: block;
+    color: #fca5a5;
+    background: #2a1111;
+    border: 1px solid #ef4444;
+}
+
+.registration-form .form-note {
+    text-align: center;
+    color: #b9afc5;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+    .registration-section {
+        padding: 55px 0;
+    }
+
+    .registration-form {
+        padding: 25px;
+    }
+
+    .registration-heading h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .registration-form {
+        padding: 18px;
+    }
+
+    .registration-form .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-buttons {
+        flex-direction: column;
+    }
+
+    .registration-heading h2 {
+        font-size: 25px;
+    }
+}
+

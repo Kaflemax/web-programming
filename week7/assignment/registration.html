@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Register as a player at Kaflemax Corporation Pvt. Ltd.">
+
+    <title>Player Registration | Kaflemax Corporation Pvt. Ltd.</title>
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        body {
+            background-color: #08060d;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: #100b19;
+            border-bottom: 2px solid #8b2cff;
+            box-shadow: 0 3px 20px rgba(139, 44, 255, 0.25);
+        }
+
+        .navbar-brand h2 {
+            font-size: 28px;
+            letter-spacing: 3px;
+            font-weight: 900;
+            color: white;
+            margin: 0;
+        }
+
+        .navbar-brand h2 span,
+        .footer-logo h2 span {
+            color: #a855f7;
+        }
+
+        .navbar-brand p {
+            color: #b99bd8;
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .nav-link {
+            color: #dddddd !important;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #c084fc !important;
+        }
+
+        /* PAGE BANNER */
+
+        .page-banner {
+            text-align: center;
+            padding: 80px 20px;
+
+            background:
+                radial-gradient(
+                    circle at 80% 40%,
+                    rgba(126, 34, 206, 0.25),
+                    transparent 40%
+                ),
+                linear-gradient(
+                    120deg,
+                    #08060d,
+                    #190d29,
+                    #08060d
+                );
+
+            border-bottom: 1px solid #54218c;
+        }
+
+        .page-banner .eyebrow {
+            color: #c084fc;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        .page-banner h1 {
+            font-size: 48px;
+            font-weight: 900;
+            margin: 15px 0;
+        }
+
+        .page-banner h1 span {
+            color: #a855f7;
+        }
+
+        .page-banner p:last-child {
+            color: #b9b0c5;
+        }
+
+        /* REGISTRATION SECTION */
+
+        .registration-section {
+            padding: 80px 15px;
+            background: #08060d;
+        }
+
+        .registration-container {
+            max-width: 850px;
+            margin: auto;
+            padding: 40px;
+
+            background: #171020;
+            border: 1px solid #43235c;
+            border-radius: 12px;
+
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        /* FORM HEADING */
+
+        .registration-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .registration-heading p:first-child {
+            color: #c084fc;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .registration-heading h2 {
+            font-size: 30px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .registration-heading h2 span {
+            color: #a855f7;
+        }
+
+        .registration-heading .muted {
+            color: #b9b0c5;
+            font-size: 14px;
+        }
+
+        /* FORM SECTION TITLES */
+
+        .form-section-title {
+            color: #c084fc;
+            font-size: 20px;
+            font-weight: bold;
+
+            margin: 35px 0 20px;
+            padding-bottom: 10px;
+
+            border-bottom: 1px solid #54336c;
+        }
+
+        /* FORM LABELS */
+
+        .registration-form label {
+            color: #e5d8f0;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        /* INPUT FIELDS */
+
+        .registration-form .form-control,
+        .registration-form .form-select {
+            background-color: #0d0815;
+            color: white;
+
+            border: 1px solid #54336c;
+            border-radius: 6px;
+
+            padding: 12px;
+        }
+
+        .registration-form .form-control::placeholder {
+            color: #8e819b;
+        }
+
+        .registration-form .form-control:focus,
+        .registration-form .form-select:focus {
+            background-color: #0d0815;
+            color: white;
+
+            border-color: #a855f7;
+
+            box-shadow: 0 0 8px rgba(168, 85, 247, 0.35);
+        }
+
+        .registration-form .form-select option {
+            background: #171020;
+            color: white;
+        }
+
+        .registration-form input[type="date"] {
+            color-scheme: dark;
+        }
+
+        /* RADIO AND CHECKBOX */
+
+        .registration-form .form-check {
+            margin-right: 20px;
+        }
+
+        .registration-form .form-check-label {
+            color: #d6c9e2;
+            font-weight: normal;
+        }
+
+        .registration-form .form-check-input {
+            background-color: #0d0815;
+            border-color: #a855f7;
+        }
+
+        .registration-form .form-check-input:checked {
+            background-color: #a855f7;
+            border-color: #a855f7;
+        }
+
+        .registration-form .form-check-input:focus {
+            box-shadow: 0 0 8px rgba(168, 85, 247, 0.4);
+        }
+
+        /* TERMS */
+
+        .terms-group {
+            background: #0d0815;
+            border: 1px solid #43235c;
+            border-radius: 6px;
+            padding: 15px;
+            margin-top: 25px;
+        }
+
+        /* BUTTONS */
+
+        .btn-register {
+            background: linear-gradient(
+                90deg,
+                #7e22ce,
+                #a855f7
+            );
+
+            border: 1px solid #c084fc;
+            color: white;
+
+            padding: 12px 25px;
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn-register:hover {
+            background: #c084fc;
+            color: black;
+
+            transform: translateY(-3px);
+            box-shadow: 0 0 20px #a855f7;
+        }
+
+        .btn-reset {
+            background: transparent;
+            border: 1px solid #a855f7;
+            color: #c084fc;
+
+            padding: 12px 25px;
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn-reset:hover {
+            background: #a855f7;
+            color: white;
+
+            transform: translateY(-3px);
+        }
+
+        .form-note {
+            color: #9688a3;
+            font-size: 12px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #100b19;
+            padding: 45px 20px 25px;
+
+            border-top: 2px solid #8b2cff;
+
+            text-align: center;
+        }
+
+        .footer-logo {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-logo h2 {
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: 3px;
+        }
+
+        .footer-logo p {
+            color: #b99bd8;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        .footer-links {
+            margin: 25px 0;
+        }
+
+        .footer-links a {
+            display: inline-block;
+            color: #c9bed4;
+
+            text-decoration: none;
+            font-size: 14px;
+
+            margin: 5px 12px;
+        }
+
+        .footer-links a:hover {
+            color: #c084fc;
+        }
+
+        footer hr {
+            border: none;
+            border-top: 1px solid #38204d;
+            opacity: 1;
+            margin: 20px 0;
+        }
+
+        .copyright {
+            color: #887b95;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .page-banner h1 {
+                font-size: 35px;
+            }
+
+            .registration-container {
+                padding: 25px 18px;
+            }
+
+            .registration-heading h2 {
+                font-size: 24px;
+            }
+
+            .form-section-title {
+                font-size: 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar navbar-expand-lg">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+
+                <h2>KAFLE<span>MAX</span></h2>
+
+                <p>CORPORATION PVT. LTD.</p>
+
+            </a>
+
+            <div class="navbar-nav ms-auto flex-row flex-wrap">
+
+                <a class="nav-link" href="index.html">Home</a>
+
+                <a class="nav-link" href="about.html">About</a>
+
+                <a class="nav-link" href="games.html">Our Games</a>
+
+                <a class="nav-link active" href="registration.html">
+                    Registration
+                </a>
+
+                <a class="nav-link" href="contact.html">Contact Us</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PAGE BANNER -->
+
+    <section class="page-banner">
+
+        <p class="eyebrow">JOIN THE KAFLEMAX COMMUNITY</p>
+
+        <h1>PLAYER <span>REGISTRATION</span></h1>
+
+        <p>
+            Create your account and become a part of the
+            Kaflemax gaming community.
+        </p>
+
+    </section>
+
+
+    <!-- REGISTRATION FORM -->
+
+    <section class="registration-section">
+
+        <div class="registration-container">
+
+            <div class="registration-heading">
+
+                <p>START YOUR GAMING JOURNEY</p>
+
+                <h2>CREATE YOUR <span>ACCOUNT</span></h2>
+
+                <p class="muted">
+                    Please fill in the information below to register.
+                    Fields marked with * are required.
+                </p>
+
+            </div>
+
+
+            <form class="registration-form" action="#" method="post">
+
+                <!-- PERSONAL INFORMATION -->
+
+                <h3 class="form-section-title">
+                    01. Personal Information
+                </h3>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="fullname" class="form-label">
+                            Full Name *
+                        </label>
+
+                        <input type="text"
+                            class="form-control"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="3">
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="username" class="form-label">
+                            Username *
+                        </label>
+
+                        <input type="text"
+                            class="form-control"
+                            id="username"
+                            name="username"
+                            placeholder="Choose a username"
+                            required
+                            minlength="4">
+
+                    </div>
+
+                </div>
+
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="email" class="form-label">
+                            Email Address *
+                        </label>
+
+                        <input type="email"
+                            class="form-control"
+                            id="email"
+                            name="email"
+                            placeholder="example@gmail.com"
+                            required>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="phone" class="form-label">
+                            Phone Number *
+                        </label>
+
+                        <input type="tel"
+                            class="form-control"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            pattern="[0-9+\-\s]{7,15}"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="dob" class="form-label">
+                            Date of Birth *
+                        </label>
+
+                        <input type="date"
+                            class="form-control"
+                            id="dob"
+                            name="dob"
+                            required>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="country" class="form-label">
+                            Country *
+                        </label>
+
+                        <select class="form-select"
+                            id="country"
+                            name="country"
+                            required>
+
+                            <option value="">Select your country</option>
+
+                            <option value="Nepal">Nepal</option>
+
+                            <option value="India">India</option>
+
+                            <option value="USA">United States</option>
+
+                            <option value="UK">United Kingdom</option>
+
+                            <option value="Australia">Australia</option>
+
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENDER -->
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Gender *
+                    </label>
+
+                    <div class="d-flex flex-wrap gap-3">
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="radio"
+                                name="gender"
+                                id="male"
+                                value="Male"
+                                required>
+
+                            <label class="form-check-label" for="male">
+                                Male
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="radio"
+                                name="gender"
+                                id="female"
+                                value="Female">
+
+                            <label class="form-check-label" for="female">
+                                Female
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="radio"
+                                name="gender"
+                                id="other"
+                                value="Other">
+
+                            <label class="form-check-label" for="other">
+                                Other
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GAMING INFORMATION -->
+
+                <h3 class="form-section-title">
+                    02. Gaming Information
+                </h3>
+
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="favoriteGame" class="form-label">
+                            Favorite Game *
+                        </label>
+
+                        <select class="form-select"
+                            id="favoriteGame"
+                            name="favoriteGame"
+                            required>
+
+                            <option value="">Choose a game</option>
+
+                            <option value="Action">Action Games</option>
+
+                            <option value="Adventure">Adventure Games</option>
+
+                            <option value="Racing">Racing Games</option>
+
+                            <option value="Sports">Sports Games</option>
+
+                            <option value="Strategy">Strategy Games</option>
+
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="experience" class="form-label">
+                            Gaming Experience *
+                        </label>
+
+                        <select class="form-select"
+                            id="experience"
+                            name="experience"
+                            required>
+
+                            <option value="">Select experience</option>
+
+                            <option value="Beginner">Beginner</option>
+
+                            <option value="Intermediate">Intermediate</option>
+
+                            <option value="Advanced">Advanced</option>
+
+                            <option value="Professional">Professional</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GAMING INTERESTS -->
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Gaming Interests (Select any)
+                    </label>
+
+                    <div class="d-flex flex-wrap gap-3">
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="checkbox"
+                                name="interests"
+                                id="online"
+                                value="Online Gaming">
+
+                            <label class="form-check-label" for="online">
+                                Online Gaming
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="checkbox"
+                                name="interests"
+                                id="mobile"
+                                value="Mobile Gaming">
+
+                            <label class="form-check-label" for="mobile">
+                                Mobile Gaming
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="checkbox"
+                                name="interests"
+                                id="pc"
+                                value="PC Gaming">
+
+                            <label class="form-check-label" for="pc">
+                                PC Gaming
+                            </label>
+
+                        </div>
+
+
+                        <div class="form-check">
+
+                            <input class="form-check-input"
+                                type="checkbox"
+                                name="interests"
+                                id="esports"
+                                value="Esports">
+
+                            <label class="form-check-label" for="esports">
+                                Esports
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ABOUT YOURSELF -->
+
+                <div class="mb-4">
+
+                    <label for="about" class="form-label">
+                        About Yourself
+                    </label>
+
+                    <textarea class="form-control"
+                        id="about"
+                        name="about"
+                        rows="5"
+                        placeholder="Tell us something about yourself and your gaming interests..."></textarea>
+
+                </div>
+
+
+                <!-- ACCOUNT SECURITY -->
+
+                <h3 class="form-section-title">
+                    03. Account Security
+                </h3>
+
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="password" class="form-label">
+                            Password *
+                        </label>
+
+                        <input type="password"
+                            class="form-control"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            required
+                            minlength="8">
+
+                    </div>
+
+
+                    <div class="col-md-6 mb-3">
+
+                        <label for="confirmPassword" class="form-label">
+                            Confirm Password *
+                        </label>
+
+                        <input type="password"
+                            class="form-control"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Confirm your password"
+                            required
+                            minlength="8">
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS AND CONDITIONS -->
+
+                <div class="terms-group">
+
+                    <div class="form-check">
+
+                        <input class="form-check-input"
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required>
+
+                        <label class="form-check-label" for="terms">
+                            I agree to the Terms and Conditions *
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORM BUTTONS -->
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+
+                    <button type="submit" class="btn btn-register">
+                        REGISTER NOW
+                    </button>
+
+                    <button type="reset" class="btn btn-reset">
+                        RESET FORM
+                    </button>
+
+                </div>
+
+
+                <p class="form-note">
+                    By registering, you agree to join the
+                    Kaflemax gaming community.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a class="footer-logo" href="index.html">
+
+            <h2>KAFLE<span>MAX</span></h2>
+
+            <p>CORPORATION PVT. LTD.</p>
+
+        </a>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="games.html">Our Games</a>
+
+            <a href="registration.html">Registration</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+        <hr>
+
+        <p class="copyright">
+            © Kaflemax Corporation Pvt. Ltd. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+```
